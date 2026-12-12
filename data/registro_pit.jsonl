@@ -4020,3 +4020,4 @@
 {"acq": 1796879885, "agente": "coda_viva", "fonte": "catena-viva", "chain": "robinhood", "quanti": 30, "giro": "48474163360", "dettaglio": {"chiamate": 1959}}
 {"acq": 1796935581, "agente": "coda_viva", "fonte": "catena-viva", "chain": "robinhood", "quanti": 29, "giro": "48636112219", "dettaglio": {"chiamate": 1780}}
 {"acq": 1796985758, "agente": "coda_viva", "fonte": "catena-viva", "chain": "robinhood", "quanti": 56, "giro": "48760598156", "dettaglio": {"chiamate": 1834}}
+{"acq": 1797045902, "agente": "coda_viva", "fonte": "catena-viva", "chain": "robinhood", "quanti": 11, "giro": "48921659651", "dettaglio": {"chiamate": 2021}}
